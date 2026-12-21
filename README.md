@@ -82,4 +82,8 @@ Open **`http://localhost`** (or **`http://<YOUR_EC2_PUBLIC_IP>`**) in your brows
 
 ## Screenshots
 
-![Expense Tracker Dashboard](screenshots/dashboard.png)
+### Login Page
+![Login Page](screenshots/Login%20page.png)
+
+### Expense Tracker Dashboard
+![Main Dashboard](screenshots/Main%20dashboard.png)

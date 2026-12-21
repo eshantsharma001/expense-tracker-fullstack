@@ -31,7 +31,7 @@ This application follows a **3-tier microservices architecture** connected over 
 ## Project Structure
 
 ```text
-my-expense-tracker/
+expense-tracker-fullstack/
 ├── .env.example            # Template for required environment variables
 ├── .gitignore              # Excludes .env and Python cache files
 ├── Dockerfile              # Lightweight Python 3.11-slim + Gunicorn build
@@ -40,6 +40,9 @@ my-expense-tracker/
 │   └── init.sql            # MySQL database schema & default categories
 ├── nginx/
 │   └── default.conf        # Reverse proxy routing configuration
+├── screenshots/
+│   ├── Login page.png      # Sign-in UI preview
+│   └── Main dashboard.png  # Expense dashboard UI preview
 └── app/
     ├── app.py              # Flask routes, auth decorators & SQL queries
     ├── requirements.txt    # Python dependencies
